@@ -6,7 +6,7 @@
   "rolloutPercentage": 100,
   "sizeBytes": 70844708,
   "sha256": "884e437168131b4d6192a1fcb3b44716a966d1ab5c27f3a2a16109cb34ccf6b6",
-  "downloadUrl": "https://github.com/FahadBinHussain/bolo-releases/releases/download/v12534-stable/bolo-keyboard-12534-stable-arm64-v8a.apk",
+  "downloadUrl": "https://github.com/bolokey/bolo-key-releases/releases/download/v12534-stable/bolo-keyboard-12534-stable-arm64-v8a.apk",
   "builtAt": "2026-11-25T14:38:59.589Z",
   "changelogBn": "ভয়েস টাইপিং এখন আরও নিরাপদ ও নির্ভরযোগ্য, সাইন-ইনের পর কিবোর্ড আর ছোট হয়ে যায় না, আর Pro ব্যবহারকারীরা অ্যাপের আইকন বদলাতে পারবেন — সাথে হঠাৎ সাইন-আউট, ডাবল আপডেট নোটিফিকেশন আর হোম স্ক্রিনের নোটিফিকেশন ক্র্যাশের ফিক্স।",
   "changelogEn": "Voice typing is more secure and reliable now, the keyboard no longer shrinks after sign-in, and Pro users can pick their app icon — plus fixes for surprise sign-outs, duplicate update notifications, and the home-screen notification crash.",
@@ -15,13 +15,13 @@
       "abi": "arm64-v8a",
       "sizeBytes": 70844708,
       "sha256": "884e437168131b4d6192a1fcb3b44716a966d1ab5c27f3a2a16109cb34ccf6b6",
-      "downloadUrl": "https://github.com/FahadBinHussain/bolo-releases/releases/download/v12534-stable/bolo-keyboard-12534-stable-arm64-v8a.apk"
+      "downloadUrl": "https://github.com/bolokey/bolo-key-releases/releases/download/v12534-stable/bolo-keyboard-12534-stable-arm64-v8a.apk"
     },
     {
       "abi": "armeabi-v7a",
       "sizeBytes": 65837048,
       "sha256": "08739f7447c8561cdde5f9fadb8529bb358ded5e6798ed8f60c0e4c2f1c5e24e",
-      "downloadUrl": "https://github.com/FahadBinHussain/bolo-releases/releases/download/v12534-stable/bolo-keyboard-12534-stable-armeabi-v7a.apk"
+      "downloadUrl": "https://github.com/bolokey/bolo-key-releases/releases/download/v12534-stable/bolo-keyboard-12534-stable-armeabi-v7a.apk"
     }
   ],
   "releases": [
